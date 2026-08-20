@@ -1,6 +1,6 @@
 import newton
 import numpy as n
-
+# chin!!!!
 def first_derivative(f, x, epsilon=1e-5):
     """calculate the first derivative of the function f"""
     return (f(x+epsilon)-f(x))/epsilon
